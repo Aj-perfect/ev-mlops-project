@@ -18,3 +18,7 @@ This project explores the development of an end-to-end Machine Learning Operatio
 
 ## Learning Progress
 Git and GitHub fundamentals: First commit completed
+
+## Branching Practice
+Created a feature branch to practice independent development and Git collaboration
+
