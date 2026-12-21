@@ -15,7 +15,3 @@ This project explores the development of an end-to-end Machine Learning Operatio
 - Linux (Ubuntu via WSL)
 - Git and GitHub
 - Machine Learning
-
-## Learning Process
-Git and GitHub fundamentals: First commit completed
-
