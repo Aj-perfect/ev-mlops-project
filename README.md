@@ -22,3 +22,8 @@ Git and GitHub fundamentals: First commit completed
 ## Branching Practice
 Created a feature branch to practice independent development and Git collaboration
 
+## Version Control
+
+This project uses Git for version control and GitHub for remote repository hosting.
+
+The local repository is connected to GitHub through the main branch.
